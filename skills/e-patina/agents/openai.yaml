@@ -1,0 +1,4 @@
+interface:
+  display_name: "E-Patina"
+  short_description: "Apply one-image patina using fixed rarity levels."
+  default_prompt: "Use $e-patina on one image with one of these keywords: 普通包浆, 稀有包浆, 史诗包浆, 传说包浆, 神话包浆."
